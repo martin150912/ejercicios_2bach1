@@ -1,4 +1,3 @@
-package org.example;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -19,15 +18,15 @@ public class Saludo {
             System.out.println("Hola OICV");
         }
 
-        if (numerotes == 0){
-
-            for (int i = 0; i < numeritos; i++) {
-                System.out.println("Hola OICV");
-            }
-
-        }else {
-
-        }
+//        if (numerotes == 0){
+//
+//            for (int i = 0; i < numeritos; i++) {
+//                System.out.println("Hola OICV");
+//            }
+//
+//        }else {
+//
+//        }
 
     }
 }
